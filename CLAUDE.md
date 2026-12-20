@@ -15,7 +15,7 @@ The vault is managed via the **Claudian** plugin (`.obsidian/plugins/realclaudia
 | `Charlas/` | Narrative summary, script and checklist for each talk session; `Charlas/guiones/` holds the full speaker script |
 | `Conceptos/` | Definitions of the key concepts in the series, split into `nivel-1-fundamentos` through `nivel-4-frontera` |
 | `Demos/` | Specs, configs, and step-by-step guides for live demos |
-| `Recursos/` | Reusable technical references and the RCA project's own configuration artifacts |
+| `Recursos/` | Reusable technical references, the RCA project's own configuration artifacts, and weekly AI news digests (`ia-al-dia-semana-DD-MM-DD-MM-YYYY.md`, weeks run Tuesday to Monday) |
 | `Proyectos/` | Demo projects used as the live vehicle for the series (currently RCA — Resin Craft Art) |
 | `Plantillas/` | OKF templates for new files (talk, concept, decision, demo, team profile, idea) |
 | `Ideas/` | Inbox of ideas to try (`Ideas/Probando/`, `Ideas/Descartadas/`). Each note records problem, cost to test, source and verdict (real or humo); discarded ones record why. Index: `Ideas/indice-ideas.md`. The tag `no-web` keeps a note out of the web Biblioteca |
@@ -38,7 +38,7 @@ Each talk adds to, or builds on, one or more pieces. `[[arnes-completo]]` and `[
 
 ## Talk series status
 
-The arc of "el arnés completo" closed at Charla 13. From Charla 14 onward the series continues as independent thematic blocks (governance, security, SDD tooling, choosing AI tools, how AI thinks internally, agents that act, the open executor, IA-first mindset, verifying before building). Charla 21 was given by a colleague, not Juan, and has no file in this vault.
+The arc of "el arnés completo" closed at Charla 13. From Charla 14 onward the series continues as independent thematic blocks (governance, security, SDD tooling, choosing AI tools, how AI thinks internally, agents that act, the open executor, IA-first mindset, verifying before building, verifying after building, and a retrospective of the series). Charla 21 was given by a colleague, not Juan, and has no file in this vault.
 
 | # | Title | Status |
 |---|---|---|
@@ -47,7 +47,11 @@ The arc of "el arnés completo" closed at Charla 13. From Charla 14 onward the s
 | 21 | Copilot, WorkIQ, PowerPoints (colleague's talk) | Done — not tracked in this vault |
 | 22 | Pregúntale primero — IA-first mindset | Done — 7 oct 2026 |
 | 23 | Comprobar antes de construir — BDD, ODD, AI harness engineering | Done — 14 oct 2026, attendance record (141) |
-| Next | TBD — a future talk is reserved for the "after building" half of Comprobar (ai-code-review + RDD) | Planned |
+| 24 | Comprobar después de construir — ai-code-review y RDD | Done — 28 oct 2026, 110 attendees |
+| 25 | No file in this vault | To confirm |
+| 26 | Retrospectiva — qué hemos visto y para qué sirve cada cosa | Done — 25 nov 2026, 111 attendees |
+| 27 | Planned for 2 dic 2026 by a colleague (per the Charla 26 note) | Not tracked in this vault |
+| Next | TBD — Publicar and Mantener, the last two stops of the six-stop cycle from Charla 22, unscheduled | Planned |
 
 Always check `index.md` for the authoritative, up-to-date table — this file only tracks the big picture.
 
