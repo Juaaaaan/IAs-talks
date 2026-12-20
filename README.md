@@ -3,7 +3,7 @@ type: Indice
 title: "IAs-talks — Base de conocimiento"
 description: "Vault de conocimiento de la serie de charlas de IA. Wiki LLM en formato OKF navegable por agentes y humanos. 100+ ficheros markdown interconectados."
 tags: [indice, vault, wiki-llm, okf, ia, charlas, conocimiento]
-timestamp: "2026-11-27"
+timestamp: "2026-12-20"
 ---
 
 # 🧠 IA Talks — Base de conocimiento
@@ -80,8 +80,12 @@ Las cinco juntas = el arnés completo = AI harness engineering
 | 21 | — Copilot, WorkIQ y PowerPoints (impartida por un compañero, sin ficha en el vault) | ✅ Impartida |
 | 22 | [[charla-22-preguntale-primero\|Pregúntale primero: mentalidad IA-first]] | ✅ Impartida — 7 oct 2026 |
 | 23 | [[charla-23-comprobar-antes-de-construir\|Comprobar antes de construir: BDD, ODD y el arnés con nombre]] | ✅ Impartida — 14 oct 2026 — récord de asistencia (141) |
+| 24 | [[charla-24-comprobar-despues-de-construir\|Comprobar después de construir: ai-code-review y RDD]] | ✅ Impartida — 28 oct 2026 — 110 asistentes |
+| 25 | — Sin ficha en el vault | ❔ Por confirmar |
+| 26 | [[charla-26-retrospectiva\|Retrospectiva: qué hemos visto y para qué sirve cada cosa]] | ✅ Impartida — 25 nov 2026 — 111 asistentes |
+| 27 | — Prevista el 2 dic 2026 a cargo de un compañero (según la ficha de la 26), sin ficha en el vault | ❔ Por confirmar |
 
-> Serie en curso (7–23 impartidas, con la 21 fuera del pipeline del vault por no haberla dado Juan). El propietario original de la serie recuperó la titularidad en septiembre y sigue coexistiendo con este pipeline. El arco del arnés completo se cerró en la 13; desde la 14 la serie continúa con bloques temáticos independientes. Próxima charla: por definir — queda reservada una sesión futura para la mitad "después de construir" de Comprobar (ai-code-review + RDD).
+> Serie en curso (7–26 con ficha en el vault, salvo la 21, impartida por un compañero y fuera del pipeline, y la 25, sin ficha). El propietario original de la serie recuperó la titularidad en septiembre y sigue coexistiendo con este pipeline. El arco del arnés completo se cerró en la 13; desde la 14 la serie continúa con bloques temáticos independientes. La mitad "después de construir" de Comprobar (ai-code-review + RDD) se cerró en la 24. Próxima charla: por definir — del ciclo de seis paradas de la 22 quedan **Publicar** y **Mantener**, sin planificar ni fecha.
 
 ---
 
