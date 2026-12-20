@@ -27,7 +27,7 @@ Fuente: GitHub Octoverse, tal como lo recoge [The Neuron, 29-10-2026](https://th
 
 **Qué ha pasado.** El 29 de octubre Google presentó Gemini 4 Carbon, orientado a tareas de ciberseguridad y con acceso restringido a través de un programa de acceso controlado. Los resultados de pruebas que acompañan al lanzamiento son de Google y no están verificados de forma independiente.
 
-**Por qué te importa.** Es la segunda empresa que reserva su modelo más potente para organizaciones verificadas, algo que la audiencia ya ha visto con otros modelos de frontera. Para [[charla-17-elegir-ia]]: «el mejor modelo» puede no estar disponible para ti, y eso es una decisión del proveedor, no un fallo técnico.
+**Por qué te importa.** Para [[charla-17-elegir-ia]]: «el mejor modelo» puede no estar disponible para ti, y eso lo decide el proveedor, no es un fallo técnico.
 
 Fuente: [The Neuron, 29-10-2026](https://theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-october-29-2026/).
 
