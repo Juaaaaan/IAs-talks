@@ -27,7 +27,7 @@ Fuente: The Hacker News, vía [AI Weekly, 15-12-2026](https://aiweekly.co/ai-new
 
 **Qué ha pasado.** Según 404 Media, documentos judiciales hechos públicos muestran que Meta planeó comprar hasta 20 millones de libros, cortarles el lomo y escanearlos para entrenar a Muse, con un «supersitio» en Texas y una operación para escanear 3 millones de libros. Son planes recogidos en documentos judiciales y una presentación interna, no hechos confirmados como ejecutados.
 
-**Por qué te importa.** Contexto para la discusión sobre derechos de autor y datos de entrenamiento: de dónde salen los datos con que se entrenan los modelos sigue siendo una cuestión abierta y llegando a los tribunales. Relacionado con las demandas de editores contra Anthropic y otras empresas vistas en semanas anteriores.
+**Por qué te importa.** Contexto para la discusión sobre derechos de autor y datos de entrenamiento: de dónde salen los datos con que se entrenan los modelos sigue siendo una cuestión abierta que está llegando a los tribunales.
 
 Fuente: 404 Media, vía [AI Weekly, 15-12-2026](https://aiweekly.co/ai-news-today/edition/2026-12-15).
 
