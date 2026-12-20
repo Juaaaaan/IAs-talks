@@ -35,6 +35,7 @@ IAs-talks/
 │   └── RCA/
 │       ├── Developer/    ← Decisiones técnicas del proyecto
 │       └── Equipo/       ← Perfiles de madurez IA del equipo (7 perfiles)
+├── Ideas/                ← Bandeja de ideas por probar (Probando/, Descartadas/); la etiqueta no-web las oculta de la Biblioteca
 └── Plantillas/           ← Templates OKF para nuevos ficheros
 ```
 
