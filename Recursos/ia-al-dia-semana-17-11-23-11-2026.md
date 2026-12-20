@@ -1,7 +1,7 @@
 ---
 type: Recurso
 title: "IA al día — Semana del 17 al 23 de noviembre de 2026"
-description: "Novedades de IA del 17 al 23 de noviembre de 2026: Anthropic fija el precio de su salida a bolsa a 83 dólares por acción, Gemini 4 Neon, la polémica de Muse (Meta) y los mensajes de Signal, bancos que trasladan al cliente las pérdidas por agentes de IA, un supuesto proof de VP distinto de VNP escrito por Claude y Claude Ship."
+description: "Novedades de IA del 17 al 23 de noviembre de 2026: Anthropic fija el precio de su salida a bolsa a 83 dólares por acción, Gemini 4 Neon, la polémica de Muse (Meta) y los mensajes de Signal, bancos que trasladan al cliente las pérdidas por agentes de IA, una supuesta prueba de que VP es distinto de VNP escrita por Claude y Claude Ship."
 tags: [recurso, ia-al-dia, novedades, digest-semanal, semana-17-11-2026]
 related: [charla-24-comprobar-despues-de-construir, charla-15-seguridad, charla-17-elegir-ia, charla-14-gobernanza]
 timestamp: "2026-12-20"
@@ -53,7 +53,7 @@ Fuente: TechCrunch, vía [AI Weekly, 19-11-2026](https://aiweekly.co/ai-news-tod
 
 ---
 
-## 5. Anthropic publica un supuesto proof de VP ≠ VNP escrito por Claude
+## 5. Anthropic publica una supuesta prueba de VP ≠ VNP escrita por Claude
 
 **Qué ha pasado.** El 23 de noviembre Anthropic publicó en GitHub un artículo de 70 páginas atribuido a Claude que afirma demostrar que VP no es igual a VNP (el análogo algebraico del problema P frente a NP), junto con una formalización en Lean 4. Anthropic dice que ningún matemático humano ha revisado la prueba. OpenAI publicó el mismo día un intento rival. Resolver VP frente a VNP no resolvería P frente a NP ni afecta a la criptografía actual. Lean comprueba que la prueba es coherente con las definiciones escritas, pero no que las definiciones sean las que los matemáticos entienden; por eso hace falta revisión humana.
 
