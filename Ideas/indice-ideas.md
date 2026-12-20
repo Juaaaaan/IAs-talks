@@ -34,3 +34,9 @@ Ordenadas por fecha de alta (la más reciente arriba).
 
 | Fecha | Idea | Estado | Coste | Veredicto |
 |---|---|---|---|---|
+| 2026-12-20 | [[comparar-coste-por-tarea-fable-52-y-opus-55]] | idea | tarde | pendiente |
+| 2026-12-20 | [[montar-evaluacion-propia-de-modelos-con-tareas-de-rca]] | idea | dias | pendiente |
+| 2026-12-20 | [[revisar-donde-guardan-credenciales-los-agentes-de-codigo]] | idea | tarde | pendiente |
+| 2026-12-20 | [[probar-varios-agentes-sobre-un-modelo-local]] | idea | tarde | pendiente |
+| 2026-12-20 | [[probar-a2ui-interfaz-devuelta-por-agentes]] | idea | dias | pendiente |
+| 2026-12-20 | [[probar-claude-ship-en-prs-de-rca]] | idea | tarde | pendiente |
