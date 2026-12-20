@@ -17,7 +17,8 @@ The vault is managed via the **Claudian** plugin (`.obsidian/plugins/realclaudia
 | `Demos/` | Specs, configs, and step-by-step guides for live demos |
 | `Recursos/` | Reusable technical references and the RCA project's own configuration artifacts |
 | `Proyectos/` | Demo projects used as the live vehicle for the series (currently RCA — Resin Craft Art) |
-| `Plantillas/` | OKF templates for new files (talk, concept, decision, demo, team profile) |
+| `Plantillas/` | OKF templates for new files (talk, concept, decision, demo, team profile, idea) |
+| `Ideas/` | Inbox of ideas to try (`Ideas/Probando/`, `Ideas/Descartadas/`). Each note records problem, cost to test, source and verdict (real or humo); discarded ones record why. Index: `Ideas/indice-ideas.md`. The tag `no-web` keeps a note out of the web Biblioteca |
 
 ## Narrative arc (critical context)
 
