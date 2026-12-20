@@ -39,7 +39,7 @@ Fuente: 404 Media, vía [AI Weekly, 15-12-2026](https://aiweekly.co/ai-news-toda
 
 **Por qué te importa.** Un ejemplo de cómo funciones «siempre atentas» chocan con la privacidad de quien no ha dado su consentimiento. Relacionable con [[charla-14-gobernanza]].
 
-Fuente: 404 Media, vía [AI Weekly, 15-12-2026](https://aiweekly.co/ai-news-today/edition/2026-12-15) · primera revisión: [AI Weekly, 8-12-2026](https://aiweekly.co/ai-news-today/edition/2026-12-08).
+Fuente: 404 Media, vía [AI Weekly, 15-12-2026](https://aiweekly.co/ai-news-today/edition/2026-12-15).
 
 ---
 
